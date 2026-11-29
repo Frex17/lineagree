@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lineagree.vercel.app/sitemap.xml
+Sitemap: https://lineagree.com/sitemap.xml

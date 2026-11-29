@@ -10,7 +10,7 @@ web
 
 ## Stack
 
-Astro, static output, deployed on Vercel (lineagree.vercel.app). Replaces the current hand-written static HTML pages. User chose Astro on 2026-11-22.
+Astro, static output, deployed on Vercel (lineagree.com; lineagree.vercel.app still answers). Replaces the current hand-written static HTML pages. User chose Astro on 2026-11-22.
 
 ## Users
 
