@@ -1,5 +1,7 @@
 {
-  "regions": ["dub1"],
+  "regions": [
+    "dub1"
+  ],
   "cleanUrls": true,
   "headers": [
     {
@@ -13,6 +15,17 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "lineagree.vercel.app"
+        }
+      ],
+      "destination": "https://lineagree.com/:path",
+      "permanent": true
+    },
     {
       "source": "/index.html",
       "destination": "/",
